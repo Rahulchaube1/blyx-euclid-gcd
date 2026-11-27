@@ -1,0 +1,12 @@
+{
+  "euclid_gcd": {
+    "prefix": "euclid_gcd",
+    "body": "euclid_gcd(${1:left}, ${2:right})",
+    "description": "Euclid Gcd \u00b7 Find the greatest common divisor of two nonnegative integral measurements using Euclid's remainder algorithm."
+  },
+  "Import euclid_gcd": {
+    "prefix": "use_euclid_gcd",
+    "body": "use vendor::euclid_gcd::euclid_gcd;",
+    "description": "Import the installed Euclid Gcd module"
+  }
+}

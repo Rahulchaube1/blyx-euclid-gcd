@@ -1,0 +1,28 @@
+{
+  "name": "blyx-euclid-gcd",
+  "displayName": "Euclid Gcd for Blyx",
+  "publisher": "RahulChaube",
+  "version": "0.1.1",
+  "description": "Find the greatest common divisor of two nonnegative integral measurements using Euclid's remainder algorithm.",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "icon": "icon.png",
+  "homepage": "https://nest.blyx-lang.space/packages/euclid_gcd.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-euclid-gcd.git"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "blyx",
+        "path": "./snippets.json"
+      }
+    ]
+  }
+}
