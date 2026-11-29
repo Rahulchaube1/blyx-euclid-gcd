@@ -6,6 +6,9 @@ Find the greatest common divisor of two nonnegative integral measurements using 
 
 Scientific and numerical methods · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-euclid-gcd](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-euclid-gcd.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-euclid-gcd)
+
 ## Function
 
 ```blyx
